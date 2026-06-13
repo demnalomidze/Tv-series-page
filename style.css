@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+body{
+    background-color: #10141E;
+}
+
+
+.menubar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242f4d;
+}
+
+.movie-svg {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.profile-svg {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.microsoft-svg{
+    cursor: pointer;
+}
+
+.reels-svg{
+    cursor: pointer;
+}
+
+.TV-series-svg{
+    cursor: pointer;
+}
+
+.saved-svg{
+    cursor: pointer;
+}
+
+.menubar-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+
+.search-conteiner{
+    margin-top: 1.5rem;
+    margin-left: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.search-input{
+    width: 170px;
+    height: 24px;
+    font-size: 1rem;
+    background-color: #10141E;
+    border: none;
+    color: white;
+}
+
+.head-text{
+    color: white;
+    font-size: 1.75rem;
+    font-weight: 400;
+    margin-top: 1.5rem;
+    margin-left: 1rem;
+}
+
+#movie-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-left: 1rem;
+    margin-top: 1.5rem;
+    gap: 1rem;
+}
+
+.images-for-conteiner{
+    width: 164px;
+    height: 110px;
+    position: relative;
+    z-index: 2;
+    grid-area: 1 / 1;
+    display: grid;
+}
+
+.describtion{
+    font-size: 0.6rem;
+    color: gray;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-top: 0.5rem;
+}
+
+.title{
+    font-size: 1.2rem;
+    color: white;
+    font-weight: 400 ;
+    margin-top: 0.25rem;
+}
+
+.saved-btn {
+    grid-area: 1 / 1;
+    z-index: 3;
+    display: grid;
+    margin-left: 7rem;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+.saved-btn:hover{
+    fill: white;
+}
+
+.movie-card{
+    display: grid;
+}
